@@ -3,7 +3,9 @@
 // Increment this version when releasing a new shell. Updates wait until all
 // current app windows close; a running concert timer is never reloaded.
 const CACHE_PREFIX = 'stay-cue-shell-';
-const CACHE_NAME = CACHE_PREFIX + 'v2';
+// v3 adds the imported lyric catalogue to the cached, self-contained index.
+// Do not skipWaiting: closing existing app windows applies the update safely.
+const CACHE_NAME = CACHE_PREFIX + 'v3';
 const ROOT = new URL('./', self.location.href);
 const INDEX = new URL('index.html', ROOT).href;
 const ASSET_MANIFEST = new URL('shell-assets.json', ROOT).href;
@@ -56,7 +58,9 @@ self.addEventListener('fetch', event => {
     event.respondWith((async () => {
       const cache = await caches.open(CACHE_NAME);
       try {
-        const response = await fetch(request);
+        // Revalidate hosted HTML so a previous release's HTTP freshness window
+        // cannot hide newly embedded lyrics after the worker updates.
+        const response = await fetch(request, { cache: 'no-cache' });
         if (response.ok && response.type === 'basic' &&
             response.headers.get('content-type')?.includes('text/html')) {
           event.waitUntil(cache.put(INDEX, response.clone()));
