@@ -1,0 +1,538 @@
+{
+  "sources": [
+    "https://drive.google.com/drive/folders/17yKGPusG0Vbl7Um1XOZPGDtxSAgs143V",
+    "https://drive.google.com/drive/folders/1xPtxFp-FaNXDuHLkT2JM5Av83V72XIUX"
+  ],
+  "hasVerifiedTimedCues": false,
+  "files": [
+    {
+      "id": "1KEMV_cEBbpvL4j4K16_Pq3noiC3REch1",
+      "title": "This & That.png",
+      "webPath": "chant-sheets/this-that.webp",
+      "matches": [],
+      "attribution": "原圖所示作者 · 保留原稿署名，時間未校對"
+    },
+    {
+      "id": "16RHZYDXeSxWqs2VTS0qItgZk2GD-OCsC",
+      "title": "DIVINE.png",
+      "webPath": "chant-sheets/divine.webp",
+      "matches": [
+        {
+          "spotifyTrackId": "15nElWknZsgnSIfVihVCQf",
+          "order": 13,
+          "title": "DIVINE",
+          "matchType": "exact-song-title",
+          "timingVerified": false,
+          "versionNote": null
+        }
+      ],
+      "attribution": "原圖所示作者 · 保留原稿署名，時間未校對"
+    },
+    {
+      "id": "1l4kGrKuVjH1OTE94NKa8N9Laoib_Eut1",
+      "title": "Do It.png",
+      "webPath": "chant-sheets/do-it.webp",
+      "matches": [
+        {
+          "spotifyTrackId": "7vwFOQvRCg2bTwE7eO9e7l",
+          "order": 18,
+          "title": "Do It (Festival Version)",
+          "matchType": "alternate-version-reference",
+          "timingVerified": false,
+          "versionNote": "Source sheet is not labelled for the playlist’s alternate version; chant text and timing require confirmation."
+        }
+      ],
+      "attribution": "原圖所示作者 · 保留原稿署名，時間未校對"
+    },
+    {
+      "id": "12gniPA2VXHqZ5X-PnaU77XaksxMOgHgs",
+      "title": "CEREMONY.png",
+      "webPath": "chant-sheets/ceremony.webp",
+      "matches": [
+        {
+          "spotifyTrackId": "3KgmBOtO2UED4eYEwz8hz0",
+          "order": 20,
+          "title": "CEREMONY - Hip Hip Version - English Version",
+          "matchType": "alternate-version-reference",
+          "timingVerified": false,
+          "versionNote": "Source sheet is not labelled for the playlist’s alternate version; chant text and timing require confirmation."
+        }
+      ],
+      "attribution": "原圖所示作者 · 保留原稿署名，時間未校對"
+    },
+    {
+      "id": "1sosEqOTq5WqCJRhbYH5DfQPb5O4ue54P",
+      "title": "DOMINO.png",
+      "webPath": "chant-sheets/domino.webp",
+      "matches": [],
+      "attribution": "原圖所示作者 · 保留原稿署名，時間未校對"
+    },
+    {
+      "id": "1hjE8MncvkzgenCClSugBrIGXukEJfadW",
+      "title": "District 9.png",
+      "webPath": "chant-sheets/district-9.webp",
+      "matches": [
+        {
+          "spotifyTrackId": "430IfeGHWJxnZOkhBYACt9",
+          "order": 2,
+          "title": "District 9",
+          "matchType": "exact-song-title",
+          "timingVerified": false,
+          "versionNote": null
+        }
+      ],
+      "attribution": "原圖所示作者 · 保留原稿署名，時間未校對"
+    },
+    {
+      "id": "1TbDlpkSZPEzfxctnwQ1TO3lMhw_GSImb",
+      "title": "JJAM.png",
+      "webPath": "chant-sheets/jjam.webp",
+      "matches": [],
+      "attribution": "原圖所示作者 · 保留原稿署名，時間未校對"
+    },
+    {
+      "id": "1B_kkE8RwIFXafKwDi8OVazzTTBoID9rx",
+      "title": "Chk Chk Boom.png",
+      "webPath": "chant-sheets/chk-chk-boom.webp",
+      "matches": [
+        {
+          "spotifyTrackId": "5yye6RvxPOo8YU0fYWQpNn",
+          "order": 21,
+          "title": "Chk Chk Boom - Festival Ver.",
+          "matchType": "alternate-version-reference",
+          "timingVerified": false,
+          "versionNote": "Source sheet is not labelled for the playlist’s alternate version; chant text and timing require confirmation."
+        }
+      ],
+      "attribution": "原圖所示作者 · 保留原稿署名，時間未校對"
+    },
+    {
+      "id": "133QhbcHXKm8t30ALCpdLUHABRCyBdJIX",
+      "title": "LALALALA.png",
+      "webPath": "chant-sheets/lalalala.webp",
+      "matches": [
+        {
+          "spotifyTrackId": "20FfCMC46eOIIrxCUdSNZT",
+          "order": 19,
+          "title": "LALALALA (Rock Ver.)",
+          "matchType": "alternate-version-reference",
+          "timingVerified": false,
+          "versionNote": "Source sheet is not labelled for the playlist’s alternate version; chant text and timing require confirmation."
+        }
+      ],
+      "attribution": "原圖所示作者 · 保留原稿署名，時間未校對"
+    },
+    {
+      "id": "1xeTXMulTABpVwn2iZAykob43LjQLTzD3",
+      "title": "S-Class.png",
+      "webPath": "chant-sheets/s-class.webp",
+      "matches": [
+        {
+          "spotifyTrackId": "3gTQwwDNJ42CCLo3Sf4JDd",
+          "order": 22,
+          "title": "S-Class",
+          "matchType": "exact-song-title",
+          "timingVerified": false,
+          "versionNote": null
+        }
+      ],
+      "attribution": "原圖所示作者 · 保留原稿署名，時間未校對"
+    },
+    {
+      "id": "1HnAwuNTeGmZ84pEaQ9Q_VwKtyX-PQLWk",
+      "title": "CASE143.png",
+      "webPath": "chant-sheets/case143.webp",
+      "matches": [
+        {
+          "spotifyTrackId": "3O8G8eVrhfXTGttyQ1xVuq",
+          "order": 32,
+          "title": "CASE 143",
+          "matchType": "exact-song-title",
+          "timingVerified": false,
+          "versionNote": null
+        }
+      ],
+      "attribution": "原圖所示作者 · 保留原稿署名，時間未校對"
+    },
+    {
+      "id": "1_XfCRzObhqnGTPPDRanuXgndAqpiQ6l8",
+      "title": "MANIAC.png",
+      "webPath": "chant-sheets/maniac.webp",
+      "matches": [
+        {
+          "spotifyTrackId": "63irPUP3xB74fHdw1Aw9zR",
+          "order": 9,
+          "title": "MANIAC",
+          "matchType": "exact-song-title",
+          "timingVerified": false,
+          "versionNote": null
+        }
+      ],
+      "attribution": "原圖所示作者 · 保留原稿署名，時間未校對"
+    },
+    {
+      "id": "1cxwhuDZc2kbKbFgkgZ0-TuMPEkbsJhbl",
+      "title": "Thunderous.png",
+      "webPath": "chant-sheets/thunderous.webp",
+      "matches": [
+        {
+          "spotifyTrackId": "0nwTMzpatarzvLvtwwzdCt",
+          "order": 14,
+          "title": "Thunderous",
+          "matchType": "exact-song-title",
+          "timingVerified": false,
+          "versionNote": null
+        }
+      ],
+      "attribution": "原圖所示作者 · 保留原稿署名，時間未校對"
+    },
+    {
+      "id": "1V7pBM908e_Sod22YXlduRJOiqY5DLQzu",
+      "title": "Back Door.png",
+      "webPath": "chant-sheets/back-door.webp",
+      "matches": [
+        {
+          "spotifyTrackId": "0XuepwFJUcKN8T5zTqoP0F",
+          "order": 8,
+          "title": "Back Door",
+          "matchType": "exact-song-title",
+          "timingVerified": false,
+          "versionNote": null
+        }
+      ],
+      "attribution": "原圖所示作者 · 保留原稿署名，時間未校對"
+    },
+    {
+      "id": "1VjRgPTPSfGFlyCUCZkLRNJIYJ9g2hJbl",
+      "title": "God's Menu.png",
+      "webPath": "chant-sheets/god-s-menu.webp",
+      "matches": [
+        {
+          "spotifyTrackId": "4XPXrcpyNr30Km6aPiflJy",
+          "order": 10,
+          "title": "God’s Menu",
+          "matchType": "exact-song-title",
+          "timingVerified": false,
+          "versionNote": null
+        }
+      ],
+      "attribution": "原圖所示作者 · 保留原稿署名，時間未校對"
+    },
+    {
+      "id": "1j1EscVfintoOYrcDgTppGZ59vK_NmaM6",
+      "title": "MIROH.png",
+      "webPath": "chant-sheets/miroh.webp",
+      "matches": [
+        {
+          "spotifyTrackId": "3888prAY7qaqRx1vjQZSdI",
+          "order": 27,
+          "title": "MIROH",
+          "matchType": "exact-song-title",
+          "timingVerified": false,
+          "versionNote": null
+        }
+      ],
+      "attribution": "原圖所示作者 · 保留原稿署名，時間未校對"
+    },
+    {
+      "id": "1eK9CNs90RIsChM2Hlqg8pdDku8Hn7z-r",
+      "title": "My Pace.png",
+      "webPath": "chant-sheets/my-pace.webp",
+      "matches": [],
+      "attribution": "原圖所示作者 · 保留原稿署名，時間未校對"
+    },
+    {
+      "id": "15Ka7EVxx3hy_ryAJ7HXhvhzUO_ZboeZQ",
+      "title": "Social path.PNG",
+      "webPath": "chant-sheets/chenz-social-path.webp",
+      "matches": [
+        {
+          "spotifyTrackId": "0fkL0fOhEzRK8WFe2ixt2d",
+          "order": 26,
+          "title": "Social Path",
+          "matchType": "exact-song-title",
+          "timingVerified": false,
+          "versionNote": null
+        }
+      ],
+      "attribution": "ChenZlyrics · 保留原稿署名，時間未校對"
+    },
+    {
+      "id": "1Tx2fLySMLAaz04dl58Y5r0onNogFL6QK",
+      "title": "Thunderous .png",
+      "webPath": "chant-sheets/chenz-thunderous.webp",
+      "matches": [
+        {
+          "spotifyTrackId": "0nwTMzpatarzvLvtwwzdCt",
+          "order": 14,
+          "title": "Thunderous",
+          "matchType": "exact-song-title",
+          "timingVerified": false,
+          "versionNote": null
+        }
+      ],
+      "attribution": "ChenZlyrics · 保留原稿署名，時間未校對"
+    },
+    {
+      "id": "1o0tr61yLsDEzPYttFMf7wj0jMTcpkn6s",
+      "title": " that , this and that） Everything I do multiply it by two I got this and that, this and that We could take a coupe or a truck vroom vroom I got this and that, this and that Cappuccino and americano I’ll take this and that, this and that Imma rip - 13.png",
+      "webPath": "chant-sheets/chenz-this-that-page-13.webp",
+      "matches": [],
+      "attribution": "ChenZlyrics · 保留原稿署名，時間未校對"
+    },
+    {
+      "id": "1tjviX5j2PD-J13qBjnEQGgNYcOqVsl_b",
+      "title": "Miroh.png",
+      "webPath": "chant-sheets/chenz-miroh.webp",
+      "matches": [
+        {
+          "spotifyTrackId": "3888prAY7qaqRx1vjQZSdI",
+          "order": 27,
+          "title": "MIROH",
+          "matchType": "exact-song-title",
+          "timingVerified": false,
+          "versionNote": null
+        }
+      ],
+      "attribution": "ChenZlyrics · 保留原稿署名，時間未校對"
+    },
+    {
+      "id": "15L1tt2iolDAVEueV-dONH4-AsXIXldyr",
+      "title": "Divine.PNG",
+      "webPath": "chant-sheets/chenz-divine.webp",
+      "matches": [
+        {
+          "spotifyTrackId": "15nElWknZsgnSIfVihVCQf",
+          "order": 13,
+          "title": "DIVINE",
+          "matchType": "exact-song-title",
+          "timingVerified": false,
+          "versionNote": null
+        }
+      ],
+      "attribution": "ChenZlyrics · 保留原稿署名，時間未校對"
+    },
+    {
+      "id": "1Nba6NQygkNmE5DBgMKCNdTYZgGyIvZ6W",
+      "title": "Back door.png",
+      "webPath": "chant-sheets/chenz-back-door.webp",
+      "matches": [
+        {
+          "spotifyTrackId": "0XuepwFJUcKN8T5zTqoP0F",
+          "order": 8,
+          "title": "Back Door",
+          "matchType": "exact-song-title",
+          "timingVerified": false,
+          "versionNote": null
+        }
+      ],
+      "attribution": "ChenZlyrics · 保留原稿署名，時間未校對"
+    },
+    {
+      "id": "1_MfXUSqO4JKUp9HMspjNkEWwmKW9aKg6",
+      "title": "Side effects .png",
+      "webPath": "chant-sheets/chenz-side-effects.webp",
+      "matches": [
+        {
+          "spotifyTrackId": "39doHPm8Vsicb2kuD0weyZ",
+          "order": 6,
+          "title": "Side Effects",
+          "matchType": "exact-song-title",
+          "timingVerified": false,
+          "versionNote": null
+        }
+      ],
+      "attribution": "ChenZlyrics · 保留原稿署名，時間未校對"
+    },
+    {
+      "id": "1MNHQ1kp40vSSXL1GsJ3lCPAZWfQqw8O7",
+      "title": "I Am YOU.PNG",
+      "webPath": "chant-sheets/chenz-i-am-you.webp",
+      "matches": [
+        {
+          "spotifyTrackId": "6ZRkZgq3o9ouLJTELktXmL",
+          "order": 5,
+          "title": "I am YOU",
+          "matchType": "exact-song-title",
+          "timingVerified": false,
+          "versionNote": null
+        }
+      ],
+      "attribution": "ChenZlyrics · 保留原稿署名，時間未校對"
+    },
+    {
+      "id": "1q6ds481uwiLUUHANu1NqeqRoO-lZ06pr",
+      "title": "CASE 143.PNG",
+      "webPath": "chant-sheets/chenz-case-143.webp",
+      "matches": [
+        {
+          "spotifyTrackId": "3O8G8eVrhfXTGttyQ1xVuq",
+          "order": 32,
+          "title": "CASE 143",
+          "matchType": "exact-song-title",
+          "timingVerified": false,
+          "versionNote": null
+        }
+      ],
+      "attribution": "ChenZlyrics · 保留原稿署名，時間未校對"
+    },
+    {
+      "id": "19lOzsY9-YGF-be8xJfAdVjLoO_1bAOEm",
+      "title": "Hellevator.PNG",
+      "webPath": "chant-sheets/chenz-hellevator.webp",
+      "matches": [
+        {
+          "spotifyTrackId": "4iNXUjXMr6rVJxH7a7yvGq",
+          "order": 3,
+          "title": "Hellevator",
+          "matchType": "exact-song-title",
+          "timingVerified": false,
+          "versionNote": null
+        }
+      ],
+      "attribution": "ChenZlyrics · 保留原稿署名，時間未校對"
+    },
+    {
+      "id": "1-nTLZdCIutgmsf2Gaw2r1puH8xnZKmFm",
+      "title": "S-Class.png",
+      "webPath": "chant-sheets/chenz-s-class.webp",
+      "matches": [
+        {
+          "spotifyTrackId": "3gTQwwDNJ42CCLo3Sf4JDd",
+          "order": 22,
+          "title": "S-Class",
+          "matchType": "exact-song-title",
+          "timingVerified": false,
+          "versionNote": null
+        }
+      ],
+      "attribution": "ChenZlyrics · 保留原稿署名，時間未校對"
+    },
+    {
+      "id": "1IJvqpe9t6qguDNbGhV2YxEKiWjt97dpP",
+      "title": "Walkin on water.png",
+      "webPath": "chant-sheets/chenz-walkin-on-water.webp",
+      "matches": [],
+      "attribution": "ChenZlyrics · 保留原稿署名，時間未校對"
+    },
+    {
+      "id": "1LRCS84kWjzWrw_ehO8_oU-zB9s5yhKZn",
+      "title": "LA LA LA 樂.PNG",
+      "webPath": "chant-sheets/chenz-lalalala.webp",
+      "matches": [
+        {
+          "spotifyTrackId": "20FfCMC46eOIIrxCUdSNZT",
+          "order": 19,
+          "title": "LALALALA (Rock Ver.)",
+          "matchType": "alternate-version-reference",
+          "timingVerified": false,
+          "versionNote": "Source sheet is not labelled for the playlist’s alternate version; chant text and timing require confirmation."
+        }
+      ],
+      "attribution": "ChenZlyrics · 保留原稿署名，時間未校對"
+    },
+    {
+      "id": "1bR7JIM5gY7qHeYrpRCTPGkvoM2SjLm2Z",
+      "title": "THIS & THAT.PNG",
+      "webPath": "chant-sheets/chenz-this-that.webp",
+      "matches": [],
+      "attribution": "ChenZlyrics · 保留原稿署名，時間未校對"
+    },
+    {
+      "id": "1pzRtfZkZez5Czmp7t42mWpShvsCAfN2B",
+      "title": "Levanter.png",
+      "webPath": "chant-sheets/chenz-levanter.webp",
+      "matches": [
+        {
+          "spotifyTrackId": "3pfykZzHS6Zj5M9XH2yNY2",
+          "order": 4,
+          "title": "Levanter",
+          "matchType": "exact-song-title",
+          "timingVerified": false,
+          "versionNote": null
+        }
+      ],
+      "attribution": "ChenZlyrics · 保留原稿署名，時間未校對"
+    },
+    {
+      "id": "1pM0WNmmwAHp1SqFDiWGt9uMJeAaJUMHR",
+      "title": "神Menu.PNG",
+      "webPath": "chant-sheets/chenz-god-s-menu.webp",
+      "matches": [
+        {
+          "spotifyTrackId": "4XPXrcpyNr30Km6aPiflJy",
+          "order": 10,
+          "title": "God’s Menu",
+          "matchType": "exact-song-title",
+          "timingVerified": false,
+          "versionNote": null
+        }
+      ],
+      "attribution": "ChenZlyrics · 保留原稿署名，時間未校對"
+    },
+    {
+      "id": "1T-WjMSnRo_1ksz3oswD8eiSnyikyxcc-",
+      "title": "Maniac.PNG",
+      "webPath": "chant-sheets/chenz-maniac.webp",
+      "matches": [
+        {
+          "spotifyTrackId": "63irPUP3xB74fHdw1Aw9zR",
+          "order": 9,
+          "title": "MANIAC",
+          "matchType": "exact-song-title",
+          "timingVerified": false,
+          "versionNote": null
+        }
+      ],
+      "attribution": "ChenZlyrics · 保留原稿署名，時間未校對"
+    },
+    {
+      "id": "19yxQMx5GmsCyt7HA5Jj4MAE1aul2-sY0",
+      "title": "CHK CHK Boom.PNG",
+      "webPath": "chant-sheets/chenz-chk-chk-boom.webp",
+      "matches": [
+        {
+          "spotifyTrackId": "5yye6RvxPOo8YU0fYWQpNn",
+          "order": 21,
+          "title": "Chk Chk Boom - Festival Ver.",
+          "matchType": "alternate-version-reference",
+          "timingVerified": false,
+          "versionNote": "Source sheet is not labelled for the playlist’s alternate version; chant text and timing require confirmation."
+        }
+      ],
+      "attribution": "ChenZlyrics · 保留原稿署名，時間未校對"
+    },
+    {
+      "id": "12gY6JghFgS78Q3Y1QbgagRg-8pDX-fHe",
+      "title": "CEREMONY .png",
+      "webPath": "chant-sheets/chenz-ceremony.webp",
+      "matches": [
+        {
+          "spotifyTrackId": "3KgmBOtO2UED4eYEwz8hz0",
+          "order": 20,
+          "title": "CEREMONY - Hip Hip Version - English Version",
+          "matchType": "alternate-version-reference",
+          "timingVerified": false,
+          "versionNote": "Source sheet is not labelled for the playlist’s alternate version; chant text and timing require confirmation."
+        }
+      ],
+      "attribution": "ChenZlyrics · 保留原稿署名，時間未校對"
+    },
+    {
+      "id": "1OrGTrwW1OC4f71c1N4zhliulIHPvkKhb",
+      "title": "DO IT .PNG",
+      "webPath": "chant-sheets/chenz-do-it.webp",
+      "matches": [
+        {
+          "spotifyTrackId": "7vwFOQvRCg2bTwE7eO9e7l",
+          "order": 18,
+          "title": "Do It (Festival Version)",
+          "matchType": "alternate-version-reference",
+          "timingVerified": false,
+          "versionNote": "Source sheet is not labelled for the playlist’s alternate version; chant text and timing require confirmation."
+        }
+      ],
+      "attribution": "ChenZlyrics · 保留原稿署名，時間未校對"
+    }
+  ]
+}
